@@ -545,7 +545,7 @@
       <nav>
         <a href="#whisper">whisper-windows-mcp</a>
         <a href="#rinsei">comfyui-rinsei</a>
-        <a href="#houdini">houdini-lidar-mcp</a>
+        <a href="#houdini">houdini-bridge-mcp</a>
         <a href="https://github.com/eviscerations" target="_blank">github ↗</a>
       </nav>
     </div>
@@ -688,65 +688,66 @@
   </section>
 
 
-  <!-- HOUDINI LIDAR -->
+  <!-- HOUDINI BRIDGE MCP -->
   <section class="project houdini" id="houdini">
     <div class="project-header">
       <div class="project-title-group">
-        <div class="project-tag">houdini · lidar · mcp · paleoglaciology</div>
-        <div class="project-name">houdini<span class="dim">-lidar-mcp</span></div>
-        <div class="project-subtitle">Cinema-quality glacial reconstruction from real 1-meter LiDAR data</div>
+        <div class="project-tag">houdini · mcp · security · geospatial</div>
+        <div class="project-name">houdini<span class="dim">-bridge-mcp</span></div>
+        <div class="project-subtitle">A secure, data-only MCP bridge for Houdini</div>
       </div>
       <span class="badge badge-wip">active dev</span>
     </div>
     <div class="project-body">
       <p class="project-desc">
-        MCP server for Houdini integrating real 1-meter USGS LiDAR data for cinema-quality
-        geological VFX. Built on seven years of independent research into the Younger Dryas
-        Impact Hypothesis. Reconstructs the Cordilleran Ice Sheet and Glacial Lake Missoula
-        from actual terrain data — KMZ glacier boundary files, point cloud cleanup pipelines,
-        Redshift lookdev, and iRender farm output.
+        An MCP server that lets an AI chat client drive SideFX Houdini through 200+ typed,
+        validated tools — VFX (FLIP, pyro, vellum, RBD, volumes) and real-world geospatial
+        reconstruction (DEM / 3DEP / LiDAR at true scale). Unlike other DCC bridges, there is
+        <strong>no arbitrary-code path</strong>: every capability is a fixed, schema-checked
+        operation, so the boundary can't be talked past. Data-only by construction; every file
+        path confined to one working folder; renders are wire-only.
       </p>
 
       <div class="feature-grid">
         <div class="feature">
-          <span class="feature-label">Data source</span>
-          <span class="feature-value hot">1m USGS LiDAR · Montana/Idaho</span>
+          <span class="feature-label">Surface</span>
+          <span class="feature-value hot">200+ typed operations</span>
         </div>
         <div class="feature">
-          <span class="feature-label">Pipeline</span>
-          <span class="feature-value">LiDAR → Houdini → Redshift</span>
+          <span class="feature-label">Security</span>
+          <span class="feature-value">Data-only · no code-execution path</span>
         </div>
         <div class="feature">
-          <span class="feature-label">Subject</span>
-          <span class="feature-value">Younger Dryas Impact · YDIH</span>
+          <span class="feature-label">Domains</span>
+          <span class="feature-value">VFX + geospatial (DEM/3DEP/LiDAR)</span>
         </div>
         <div class="feature">
-          <span class="feature-label">Render</span>
-          <span class="feature-value">iRender farm · Houdini 21</span>
+          <span class="feature-label">Gateway</span>
+          <span class="feature-value">Compiled Rust · Houdini 21</span>
         </div>
         <div class="feature">
-          <span class="feature-label">Output</span>
-          <span class="feature-value">.obj · .fbx · .abc · Disguise d3</span>
+          <span class="feature-label">Confinement</span>
+          <span class="feature-value">One working dir · wire-only renders</span>
         </div>
         <div class="feature">
-          <span class="feature-label">Research</span>
-          <span class="feature-value">300+ peer-reviewed papers</span>
+          <span class="feature-label">References</span>
+          <span class="feature-value">Offline node + VEX catalogs</span>
         </div>
       </div>
 
       <div class="terminal">
         <div class="terminal-bar"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
-        <div class="terminal-line"><span class="comment"># pipeline</span></div>
-        <div class="terminal-line"><span class="cmd">LiDAR scan <span class="val">→</span> point cloud cleanup <span class="val">→</span> KMZ boundary overlay</span></div>
-        <div class="terminal-line"><span class="cmd">ice volume mesh <span class="val">→</span> Redshift lookdev <span class="val">→</span> farm render</span></div>
+        <div class="terminal-line"><span class="comment"># how it works</span></div>
+        <div class="terminal-line"><span class="cmd">AI request <span class="val">→</span> typed tool call <span class="val">→</span> validated + confined <span class="val">→</span> Houdini</span></div>
+        <div class="terminal-line"><span class="cmd">point cloud <span class="val">→</span> clean mesh · terrain at true scale · VFX sim</span></div>
         <div class="terminal-line">&nbsp;</div>
-        <div class="terminal-line"><span class="ok">✓ Cordilleran Ice Sheet · Glacial Lake Missoula</span></div>
+        <div class="terminal-line"><span class="ok">✓ 200+ tools · no arbitrary code · confined to one folder</span></div>
       </div>
 
       <div class="links">
-        <a class="link-btn link-btn-primary" href="https://github.com/eviscerations/houdini-lidar-mcp" target="_blank">GitHub ↗</a>
+        <a class="link-btn link-btn-primary" href="https://github.com/eviscerations/houdini-bridge-mcp" target="_blank">GitHub ↗</a>
         <div class="divider"></div>
-        <span class="link-note">Houdini 21.0.671 · Real terrain data · Projection mapping output</span>
+        <span class="link-note">Security-first · data-only · Houdini 21.0.671</span>
       </div>
     </div>
   </section>
